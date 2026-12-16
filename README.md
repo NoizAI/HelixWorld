@@ -65,6 +65,21 @@ Continuous 6-DoF camera poses are injected into the video branch via Projective 
 
 ![Spatial-acoustic consistency on HelixBench](assets/figures/06_spatial_score.png)
 
+#### HelixBench motion splits
+
+[Download the two 40-case splits and evaluator](https://huggingface.co/datasets/NoizAI/Helixbench#motion-splits).
+
+Spatial scores from Table R2 of the HelixWorld paper.
+
+| Method | Source motion only ↑ | Camera motion only ↑ |
+|---|---:|---:|
+| HelixWorld | **50.25** | **54.77** |
+| EchoWM | 18.00 | 39.40 |
+| AudioX | -25.87 | 0.17 |
+| ThinkSound | 7.58 | -2.56 |
+| PrismAudio | -0.92 | -14.37 |
+| SonoWorld | -2.95 | 3.79 |
+
 ### 3. Real-Time Inference on a Single GPU
 
 On a single NVIDIA H800 GPU, HelixWorld achieves a steady-state real-time factor (RTF) of 0.77 at 768×512 and 24 FPS, including video and audio decoding. On the WBench navigation split, it outperforms most open-source silent baselines in visual quality and control responsiveness.

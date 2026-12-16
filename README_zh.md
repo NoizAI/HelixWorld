@@ -63,6 +63,21 @@ HelixWorld 是一个实时交互式音视频世界模型，在用户交互过程
 
 ![HelixBench 空间声学一致性](assets/figures/06_spatial_score.png)
 
+#### HelixBench 运动分组
+
+[下载两组测试集和评测包](https://huggingface.co/datasets/NoizAI/Helixbench#motion-splits)。仅声源运动和仅相机运动各 40 条。
+
+论文表 R2 的 Spatial 分数
+
+| 方法 | 仅声源运动 ↑ | 仅相机运动 ↑ |
+|---|---:|---:|
+| HelixWorld | **50.25** | **54.77** |
+| EchoWM | 18.00 | 39.40 |
+| AudioX | -25.87 | 0.17 |
+| ThinkSound | 7.58 | -2.56 |
+| PrismAudio | -0.92 | -14.37 |
+| SonoWorld | -2.95 | 3.79 |
+
 ### 3. 单卡实时推理
 
 在单张 NVIDIA H800 上，HelixWorld 以 768×512 分辨率、24 FPS 运行，稳态实时因子（RTF）为 0.77（含视频与音频解码）。在 WBench 导航评测中，其视觉质量与控制响应优于大多数开源无声基线。
