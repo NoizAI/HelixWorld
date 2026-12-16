@@ -65,7 +65,7 @@ HelixWorld 是一个实时交互式音视频世界模型，在用户交互过程
 
 #### HelixBench 运动分组
 
-[下载两组测试集和评测包](https://huggingface.co/datasets/NoizAI/Helixbench#motion-splits)。仅声源运动和仅相机运动各 40 条。
+[下载两组测试集和评测包](https://huggingface.co/datasets/NoizAI/Helixbench/tree/refs%2Fpr%2F5)。仅声源运动和仅相机运动各 40 条。
 
 论文表 R2 的 Spatial 分数
 

@@ -67,7 +67,7 @@ Continuous 6-DoF camera poses are injected into the video branch via Projective 
 
 #### HelixBench motion splits
 
-[Download the two 40-case splits and evaluator](https://huggingface.co/datasets/NoizAI/Helixbench#motion-splits).
+[Download the two 40-case splits and evaluator](https://huggingface.co/datasets/NoizAI/Helixbench/tree/refs%2Fpr%2F5).
 
 Spatial scores from Table R2 of the HelixWorld paper.
 
