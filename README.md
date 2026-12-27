@@ -22,6 +22,7 @@ Give it an image and a prompt. Walk forward or turn around — picture and sound
 
 ## News
 
+- **2026-12-18.** **HelixWorld** is accepted to **ICLR 2027**!
 - **2026-10-12.** We release **HelixBench**, our benchmark for interactive audio-visual world models, on [Hugging Face](https://huggingface.co/datasets/NoizAI/Helixbench). It evaluates whether synthesized sound fields track dynamic viewpoint motion.
 - **2026-09-29.** The **HelixWorld** technical report is now on [arXiv](https://arxiv.org/abs/2609.38123).
 - **2026-09-03.** We release **HelixWorld Preview v1** inference code and a preview checkpoint on [Hugging Face](https://huggingface.co/NoizAI/HelixWorld-preview). You can also roam an interactive world in the browser at [helixworld.org](https://helixworld.org/).
@@ -127,7 +128,7 @@ Actions: `W` `A` `S` `D` `left` `right` `up` `down` `stop`. Combine with `+` (`W
 ```bibtex
 @article{ke2026helixworld,
   title={HelixWorld: A Real-time Interactive Audio-Visual World Model},
-  author={Ke, Lei and Pan, Jiahao and Tian, Zeyue and Wang, Jiaming and Huang, Haoyuan and Wu, Kam Man and Fang, Pengjun and Liu, Hongyu and Qi, Chenyang and Wang, Lin and others},
+  author={Ke, Lei and Tian, Zeyue and Pan, Jiahao and Wang, Jiaming and Huang, Haoyuan and Wu, Kam Man and Fang, Pengjun and Liu, Hongyu and Qi, Chenyang and Wang, Lin and others},
   journal={arXiv preprint arXiv:2609.38123},
   year={2026}
 }

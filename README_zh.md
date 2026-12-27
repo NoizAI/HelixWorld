@@ -22,6 +22,7 @@
 
 ## 最新动态
 
+- **2026-12-18**：**HelixWorld** 被 **ICLR 2027** 录用！
 - **2026-10-12**：发布交互式音视频世界模型评测基准 **HelixBench**，已上线 [Hugging Face](https://huggingface.co/datasets/NoizAI/Helixbench)。它用于评估生成的声场能否跟随视角的动态变化。
 - **2026-09-29**：**HelixWorld** 技术报告已在 [arXiv](https://arxiv.org/abs/2609.38123) 发布。
 - **2026-09-03**：开源 **HelixWorld Preview v1** 推理代码，预览版模型权重已上线 [Hugging Face](https://huggingface.co/NoizAI/HelixWorld-preview)。也可以直接访问 [helixworld.org](https://helixworld.org/)，在浏览器中漫游交互式世界。
@@ -133,7 +134,7 @@ CUDA_VISIBLE_DEVICES=0 ./run.sh \
 ```bibtex
 @article{ke2026helixworld,
   title={HelixWorld: A Real-time Interactive Audio-Visual World Model},
-  author={Ke, Lei and Pan, Jiahao and Tian, Zeyue and Wang, Jiaming and Huang, Haoyuan and Wu, Kam Man and Fang, Pengjun and Liu, Hongyu and Qi, Chenyang and Wang, Lin and others},
+  author={Ke, Lei and Tian, Zeyue and Pan, Jiahao and Wang, Jiaming and Huang, Haoyuan and Wu, Kam Man and Fang, Pengjun and Liu, Hongyu and Qi, Chenyang and Wang, Lin and others},
   journal={arXiv preprint arXiv:2609.38123},
   year={2026}
 }
