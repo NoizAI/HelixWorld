@@ -20,6 +20,10 @@ Give it an image and a prompt. Walk forward or turn around — picture and sound
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg?style=flat-square" alt="License"></a>
 </p>
 
+<p align="center">
+  More from <a href="https://noiz.ai/?utm_source=github_helixworld">Noiz AI</a>: <a href="https://developers.noiz.ai/?utm_source=github_helixworld">Voice &amp; Audio API</a> · <a href="https://developers.noiz.ai/guides/voice-mcp">Hosted Voice MCP</a> · <a href="https://github.com/NoizAI/skills">Agent Skills</a> · <a href="https://yue.noizai.net/?utm_source=github_helixworld">YuE2 Music Studio</a>
+</p>
+
 ## News
 
 - **2026-12-18.** **HelixWorld** is accepted to **ICLR 2027**!
